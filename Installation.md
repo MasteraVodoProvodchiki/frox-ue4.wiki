@@ -1,1 +1,1 @@
-Installation
+Copy To Plugin Folder
