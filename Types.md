@@ -6,6 +6,7 @@
 * Float
 
 ## Data
+Any structs
 
 ## Value
 * Bool
