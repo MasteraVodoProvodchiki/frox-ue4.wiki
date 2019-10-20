@@ -3,6 +3,7 @@
   * [Flow](https://github.com/MasteraVodoProvodchiki/frox-ue4/wiki/Flow)
     * [Types](https://github.com/MasteraVodoProvodchiki/frox-ue4/wiki/Types)
     * [Nodes](https://github.com/MasteraVodoProvodchiki/frox-ue4/wiki/Nodes)
+    * [FlowComponent](https://github.com/MasteraVodoProvodchiki/frox-ue4/wiki/FlowComponent)
     * [Create Flow](https://github.com/MasteraVodoProvodchiki/frox-ue4/wiki/Create-Flow)
     * [Import Frame](https://github.com/MasteraVodoProvodchiki/frox-ue4/wiki/Import-Frame)
     * [Sensor](https://github.com/MasteraVodoProvodchiki/frox-ue4/wiki/Sensor)
